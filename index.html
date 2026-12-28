@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore ten conceptual processes of cognitive interruption and recovery.">
+<title>Cognitive Lab | Interruption & Recovery</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="#top"><span class="mark">CL</span> COGNITIVE LAB</a><nav><a href="#explore">Explore</a><a href="#scenario">Cue demo</a><a href="#sources">Sources</a></nav></header>
+<main id="top">
+<section class="intro"><p class="eyebrow">NEUROQUEST 2026 · PHYLLIS MIELKE</p><h1>What happens when <br>we lose our place?</h1><p>Explore the neuroscience of interruption and recovery through ten conceptual stages.</p></section>
+<section class="lab" id="explore" aria-labelledby="lab-title">
+<div class="labhead"><div><h2 id="lab-title">Explore the brain</h2><p>Select any stage to see the related cognitive process.</p></div><label class="motion"><input type="checkbox" id="motion"> Reduce motion</label></div>
+<div class="brain-wrap">
+<div class="hemis"><span>RIGHT HEMISPHERE</span><span>LEFT HEMISPHERE · MIRRORED</span></div>
+<div class="brain-image" role="img" aria-label="Two mirrored lateral brain illustrations facing inward. Approximate teaching zones are described below."><img src="assets/brains.png" alt=""><div id="zones" aria-hidden="true"></div></div>
+<p class="visual-note">Simplified AI-generated mirrored illustration. Real hemispheres differ. Soft zones are approximate teaching aids, not measured activation.</p>
+<p class="network-key"><strong>A</strong> · prefrontal control region (amber) &nbsp; <strong>B–C</strong> · dorsal attention-associated regions (cyan) &nbsp; <strong>D–E</strong> · right-dominant ventral attention regions (rose). Letters identify approximate zones, not exclusive functions.</p>
+<ul class="legend" id="legend" aria-label="Highlighted regions" aria-live="polite"></ul>
+</div>
+<div class="step-groups"><div><h3>01–05 · Focus & interruption</h3><div id="first" class="steps"></div></div><div><h3>06–10 · Switching & recovery</h3><div id="second" class="steps"></div></div></div>
+<div class="detail" id="detail" aria-live="polite" aria-atomic="true">
+<div class="detail-title"><p id="phase" class="eyebrow"></p><h2 id="stage-title"></h2><p id="process" class="process"></p></div>
+<div class="detail-grid"><article><h3>What research suggests</h3><p id="evidence"></p><div id="refs" class="ref-links"></div></article><article><h3>Illustrative brain mapping</h3><p id="systems"></p><p id="hidden" class="hidden-note"></p></article><article class="example"><h3>In everyday life</h3><p id="example"></p></article><article class="limit"><h3>What this does not show</h3><p id="limit"></p></article></div>
+<div class="controls"><button id="prev" type="button">Previous</button><span id="position"></span><button id="next" type="button">Next stage</button></div>
+</div></section>
+<section id="scenario" class="scenario"><div><p class="eyebrow">INTERACTIVE TEACHING SCENARIO</p><h2>Where was I?</h2><p>A fictional student is writing a psychology paper when a message arrives. Compare returning with and without an external memory cue.</p><p class="muted">Neither path is guaranteed to work faster. This is a fictional illustration, not an experiment.</p></div>
+<div class="demo"><p id="demo-status" class="eyebrow">Before the interruption</p><h3 id="demo-title">Psychology paper</h3><p id="demo-body">The introduction is open. The thesis is drafted, but the source summary is incomplete.</p>
+<div id="demo-choice" hidden><p>Would you leave a reminder before answering?</p><div class="choices"><button id="with-cue">Leave a cue</button><button id="without-cue">Continue without cue</button></div></div>
+<div id="cue-card" hidden><h4>Your fictional reminder</h4><dl><dt>Task</dt><dd>Psychology paper introduction</dd><dt>Stopping point</dt><dd>Thesis drafted; source summary pending</dd><dt>Next action</dt><dd>Reread the source abstract and write one sentence.</dd></dl></div><button id="demo-next">Introduce interruption</button><button id="demo-reset" class="secondary" hidden>Restart demo</button></div></section>
+<section id="sources" class="sources"><h2>Research & limitations</h2><p>These ten stages are an educational organization, not a validated neural sequence. Processes overlap, differ across tasks and may be skipped or repeated. Many references examine controlled laboratory tasks. Their findings do not establish Resume Card's efficacy or predict an individual's brain activity.</p><details><summary>Peer-reviewed references and anatomy resource (14)</summary><ol id="source-list">
+<li><strong>R1</strong> · Miller, E. K., &amp; Cohen, J. D. (2001). An integrative theory of prefrontal cortex function. Annual Review of Neuroscience, 24, 167–202. <a href="https://doi.org/10.1146/annurev.neuro.24.1.167" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R2</strong> · D'Esposito, M., &amp; Postle, B. R. (2015). The cognitive neuroscience of working memory. Annual Review of Psychology, 66, 115–142. <a href="https://doi.org/10.1146/annurev-psych-010814-015031" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R3</strong> · Corbetta, M., &amp; Shulman, G. L. (2002). Control of goal-directed and stimulus-driven attention in the brain. Nature Reviews Neuroscience, 3, 201–215. <a href="https://doi.org/10.1038/nrn755" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R4</strong> · Corbetta, M., Patel, G., &amp; Shulman, G. L. (2008). The reorienting system of the human brain: From environment to theory of mind. Neuron, 58(3), 306–324. <a href="https://doi.org/10.1016/j.neuron.2008.04.017" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R5</strong> · Dosenbach, N. U. F., et al. (2007). Distinct brain networks for adaptive and stable task control in humans. Proceedings of the National Academy of Sciences, 104, 11073–11078. <a href="https://doi.org/10.1073/pnas.0704320104" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R6</strong> · Egner, T. (2023). Principles of cognitive control over task focus and task switching. Nature Reviews Psychology, 2, 702–714. <a href="https://doi.org/10.1038/s44159-023-00234-4" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R7</strong> · Altmann, E. M., &amp; Trafton, J. G. (2002). Memory for goals: An activation-based model. Cognitive Science, 26(1), 39–83. <a href="https://doi.org/10.1207/s15516709cog2601_2" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R8</strong> · Hodgetts, H. M., &amp; Jones, D. M. (2006). Contextual cues aid recovery from interruption: The role of associative activation. Journal of Experimental Psychology: Learning, Memory, and Cognition, 32(5), 1120–1132. <a href="https://doi.org/10.1037/0278-7393.32.5.1120" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R9</strong> · Risko, E. F., &amp; Gilbert, S. J. (2016). Cognitive offloading. Trends in Cognitive Sciences, 20(9), 676–688. <a href="https://doi.org/10.1016/j.tics.2016.07.002" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R10</strong> · Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. <a href="https://doi.org/10.1016/S1364-6613(03)00028-7" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R11</strong> · Cole, M. W., et al. (2013). Multi-task connectivity reveals flexible hubs for adaptive task control. Nature Neuroscience, 16, 1348–1355. <a href="https://doi.org/10.1038/nn.3470" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R12</strong> · Clapp, W. C., Rubens, M. T., &amp; Gazzaley, A. (2010). Mechanisms of working memory disruption by external interference. Cerebral Cortex, 20(4), 859–872. <a href="https://doi.org/10.1093/cercor/bhp150" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>R13</strong> · Zickerick, B., Rösner, M., Sabo, M., &amp; Schneider, D. (2021). How to refocus attention on working memory representations following interruptions—Evidence from frontal theta and posterior alpha oscillations. European Journal of Neuroscience, 54(11), 7820–7838. <a href="https://doi.org/10.1111/ejn.15506" target="_blank" rel="noopener noreferrer">View source</a></li>
+<li><strong>A1</strong> · National Institute of Neurological Disorders and Stroke. Brain Basics: Know Your Brain. <a href="https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain" target="_blank" rel="noopener noreferrer">View source</a></li>
+</ol></details><details><summary>Development & AI assistance</summary><p>Created by Phyllis Mielke during NeuroQuest 2026, inspired by her earlier Resume Card project. ChatGPT (Asta) assisted with literature discovery, drafting, illustration and implementation. Claude (Yuno) provided preliminary scientific and visual review and approximate overlay positions; Gemini (Finral) contributed preliminary design feedback and reviewed the static overlay guide, recommending clearer labels and redundant visual cues. The AI-generated brain views are mirrored. Reviews used publication records, abstracts and selected excerpts, not comprehensive expert or clinical validation.</p><p>No diagnostic scores, personal information, measurements, accounts, or research participant data are collected by this application.</p></details></section>
+</main><footer>COGNITIVE LAB · Phyllis Mielke · I'm Not Done.</footer>
+</body></html>
